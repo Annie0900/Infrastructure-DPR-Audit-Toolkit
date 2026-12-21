@@ -15,8 +15,8 @@ A small, early-stage Python tool to help civil engineers compare daily progress 
 Requires Python 3.10 or later; no third-party libraries.
 
 ```sh
-python audit.py examples/dpr.csv examples/bill.csv
-python -m unittest discover -s tests -v
+python audit.py dpr.csv bill.csv
+python -m unittest test_audit -v
 ```
 
 The example uses fictional data: two items match and the 150 mm laying item has a 3 m over-claim. The command prints JSON. Exit codes: 0 = no differences or warnings; 1 = review required; 2 = invalid input.
