@@ -1,0 +1,5 @@
+entry_id,work_date,zone,diameter_mm,pipe_no,item,unit,quantity
+F-001,2026-01-01,Demo-A,100,1,laying,m,12.50
+F-002,2026-01-02,Demo-A,100,1,laying,m,7.50
+F-003,2026-01-02,Demo-A,100,1,tee,each,1
+F-004,2026-01-02,Demo-A,150,2,laying,m,15
